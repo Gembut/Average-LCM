@@ -34,7 +34,7 @@ Tujuan modifikasi ini adalah meningkatkan kualitas solusi awal Transportation Pr
 
 ### 2.2 Rumus AVG-LCM
 
-Skor setiap sel dihitung menggunakan:
+Skor setiap sel dapat dihitung menggunakan:
 
 ![Formula](asset/rumus.png)
 
